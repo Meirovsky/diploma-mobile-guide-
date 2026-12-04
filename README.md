@@ -43,33 +43,59 @@ The proposed mobile application solves this problem by providing an easy and int
 ## 6. UML Diagrams
 
 ### 1. Use Case Diagram
-![Use Case Diagram](docs/diagrams/01-usecase.png)
+![Use Case Diagram](diagrams/01-usecase.png)
 
 ### 2. Class Diagram
-![Class Diagram](docs/diagrams/02-class.png)
+![Class Diagram](diagrams/02-class.png)
 
 ### 3. Activity Diagram
-![Activity Diagram](docs/diagrams/03-activity.png)
+![Activity Diagram](diagrams/03-activity.png)
 
 ### 4. Sequence Diagram
-![Sequence Diagram](docs/diagrams/04-sequence.png)
+![Sequence Diagram](diagrams/04-sequence.png)
 
 ```text
 diploma-mobile-guide-/
 ├── README.md
+├── db/
+│   ├── schema.sql
+│   ├── queries.sql
+│   └── mobile_guide.db
+├── diagrams/
+│   ├── 01-usecase.drawio
+│   ├── 01-usecase.png
+│   ├── 02-class.drawio
+│   ├── 02-class.png
+│   ├── 03-activity.drawio
+│   ├── 03-activity.png
+│   ├── 04-sequence.drawio
+│   ├── 04-sequence.png
+│   ├── README.md
+│   └── architecture/
+│       ├── 05-er.drawio
+│       ├── 05-er.png
+│       ├── 05-c4-context.drawio
+│       ├── 05-c4-context.png
+│       ├── 05-c4-container.drawio
+│       └── 05-c4-container.png
 ├── docs/
-│   └── diagrams/
-│       ├── 01-usecase.png
-│       ├── 01-usecase.drawio
-│       ├── 02-class.png
-│       ├── 02-class.drawio
-│       ├── 03-activity.png
-│       ├── 03-activity.drawio
-│       ├── 04-sequence.png
-│       ├── 04-sequence.drawio
-│       └── README.md
 └── src/
 ```
+
+## 7. Database and Architecture Diagrams
+
+### ER Diagram
+![ER Diagram](diagrams/architecture/05-er.png)
+
+### C4 Context Diagram
+![C4 Context Diagram](diagrams/architecture/05-c4-context.png)
+
+### C4 Container Diagram
+![C4 Container Diagram](diagrams/architecture/05-c4-container.png)
+
+### SQL Files
+- [Database schema](db/schema.sql)
+- [SQL queries](db/queries.sql)
 
 ## 8. Technologies
 

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-12-04T16:50:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="c4-container-01" name="05-c4-container">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ttl" value="&lt;b&gt;C4 CONTAINER DIAGRAM&lt;/b&gt;&lt;br&gt;Intelligent Mobile Guide" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontColor=#17324D;" vertex="1" parent="1">
+          <mxGeometry x="250" y="25" width="650" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="user" value="&lt;b&gt;USER&lt;/b&gt;&lt;br&gt;Uses mobile app" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0288D1;fontColor=#0D3550;fontSize=16;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="35" y="280" width="150" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="mobile" value="&lt;b&gt;Mobile Application&lt;/b&gt;&lt;br&gt;&lt;br&gt;Flutter (iOS / Android)&lt;br&gt;&lt;br&gt;Camera and gallery&lt;br&gt;Login and profile&lt;br&gt;Landmark details&lt;br&gt;Favorites and history" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontColor=#1B3557;fontSize=16;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="245" y="205" width="245" height="245" as="geometry" />
+        </mxCell>
+        <mxCell id="api" value="&lt;b&gt;Backend API&lt;/b&gt;&lt;br&gt;&lt;br&gt;Python + FastAPI&lt;br&gt;&lt;br&gt;Authentication&lt;br&gt;Landmark management&lt;br&gt;Recognition orchestration&lt;br&gt;Favorites and history" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontColor=#274E13;fontSize=16;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="610" y="205" width="260" height="245" as="geometry" />
+        </mxCell>
+        <mxCell id="database" value="&lt;b&gt;SQLite Database&lt;/b&gt;&lt;br&gt;&lt;br&gt;mobile_guide.db&lt;br&gt;&lt;br&gt;Users, admins&lt;br&gt;Landmarks, categories&lt;br&gt;Images, recognitions&lt;br&gt;Favorites, reviews" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#E1D5E7;strokeColor=#9673A6;fontColor=#432B53;fontSize=16;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="205" width="210" height="245" as="geometry" />
+        </mxCell>
+        <mxCell id="recognition" value="&lt;b&gt;Image Recognition Service&lt;/b&gt;&lt;br&gt;&lt;br&gt;External ML inference API&lt;br&gt;Returns landmark label&lt;br&gt;and confidence score" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontColor=#5B4A12;fontSize=15;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="565" y="565" width="270" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="maps" value="&lt;b&gt;Maps / Location API&lt;/b&gt;&lt;br&gt;&lt;br&gt;External map provider&lt;br&gt;Map tiles and coordinates" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontColor=#5B4A12;fontSize=15;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="970" y="565" width="250" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" value="&lt;b&gt;ADMINISTRATOR&lt;/b&gt;&lt;br&gt;Manages landmark content" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0288D1;fontColor=#0D3550;fontSize=16;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="35" y="535" width="190" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="eu" value="HTTPS / JSON&lt;br&gt;Requests and responses" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#546E7A;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;fontColor=#263238;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="user" target="mobile">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="em" value="HTTPS / JSON&lt;br&gt;API calls" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#546E7A;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;fontColor=#263238;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="mobile" target="api">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edb" value="SQL&lt;br&gt;Read / write data" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#546E7A;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;fontColor=#263238;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="api" target="database">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="erq" value="HTTPS / JSON&lt;br&gt;Image + recognition request" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#546E7A;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;fontColor=#263238;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="api" target="recognition">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ers" value="HTTPS / JSON&lt;br&gt;Label + confidence" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#546E7A;strokeWidth=2;startArrow=block;startFill=1;endArrow=none;fontSize=12;fontColor=#263238;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="recognition" target="api">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="emap" value="HTTPS / JSON&lt;br&gt;Map data and coordinates" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#546E7A;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;fontColor=#263238;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="mobile" target="maps">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ea" value="HTTPS / JSON&lt;br&gt;Admin functions" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#546E7A;strokeWidth=2;endArrow=block;endFill=1;fontSize=12;fontColor=#263238;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="admin" target="api">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
